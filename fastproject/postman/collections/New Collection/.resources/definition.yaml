@@ -1,0 +1,30 @@
+$kind: collection
+name: New Collection
+variables:
+  - key: link
+    value: http://127.0.0.1:8000
+    disabled: false
+  - key: json_web_token_08ek
+    secret: true
+    disabled: false
+  - key: json_web_token_075w
+    secret: true
+    disabled: false
+  - key: json_web_token_0a83
+    secret: true
+    disabled: false
+  - key: json_web_token_0i7y
+    secret: true
+    disabled: false
+  - key: json_web_token_0xmw
+    secret: true
+    disabled: false
+  - key: json_web_token_10gx
+    secret: true
+    disabled: false
+  - key: json_web_token_0x65
+    secret: true
+    disabled: false
+  - key: json_web_token_11f9
+    secret: true
+    disabled: false

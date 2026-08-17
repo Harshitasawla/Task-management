@@ -1,0 +1,19 @@
+$kind: http-request
+name: path variable
+description: ""
+url: http://127.0.0.1:8000/api/login/
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \    \"username\": \"harshita\",\r
+
+    \    \"password\": \"Harshita@123\"\r
+
+    }"
+auth:
+  type: bearer
+  credentials:
+    token: '"{{json_web_token_0xmw}}"'
+order: 4481598972054006

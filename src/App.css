@@ -1,0 +1,437 @@
+/* =========================================
+   GLOBAL
+========================================= */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: #f3f6fb;
+  color: #172033;
+}
+
+/* =========================================
+   APP BACKGROUND
+========================================= */
+
+.app {
+  min-height: 100vh;
+  padding: 50px 20px;
+  background: linear-gradient(135deg, #f4f7fc, #eef3fa);
+}
+
+/* =========================================
+   MAIN CONTAINER
+========================================= */
+
+.container {
+  width: 100%;
+  max-width: 950px;
+  margin: auto;
+  background: #ffffff;
+  padding: 40px;
+  border-radius: 22px;
+  box-shadow: 0 15px 40px rgba(24, 39, 75, 0.10);
+}
+
+/* =========================================
+   HEADING
+========================================= */
+
+.container h1 {
+  text-align: center;
+  font-size: 34px;
+  font-weight: 700;
+  color: #18243a;
+  margin-bottom: 8px;
+}
+
+.subtitle {
+  text-align: center;
+  color: #7c8799;
+  font-size: 14px;
+  margin-bottom: 32px;
+}
+
+/* =========================================
+   FORM
+========================================= */
+
+.form {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 35px;
+}
+
+.form input {
+  flex: 1;
+  min-width: 0;
+  height: 46px;
+  padding: 0 15px;
+  border: 1px solid #dce3ed;
+  border-radius: 9px;
+  background: #fafbfd;
+  outline: none;
+  font-size: 14px;
+  color: #202b3d;
+  transition: 0.25s ease;
+}
+
+.form input::placeholder {
+  color: #9aa4b4;
+}
+
+.form input:focus {
+  border-color: #3478f6;
+  background: #ffffff;
+  box-shadow: 0 0 0 4px rgba(52, 120, 246, 0.10);
+}
+
+/* =========================================
+   FORM BUTTONS
+========================================= */
+
+.form button {
+  height: 46px;
+  padding: 0 20px;
+  border: none;
+  border-radius: 9px;
+  background: #2563eb;
+  color: white;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.25s ease;
+  white-space: nowrap;
+}
+
+.form button:hover {
+  background: #1d4ed8;
+  transform: translateY(-1px);
+}
+
+/* Update Task button */
+
+.form button:first-of-type {
+  background: #2563eb;
+}
+
+.form button:first-of-type:hover {
+  background: #1d4ed8;
+}
+
+/* Cancel button */
+
+.form button:last-of-type {
+  background: #64748b;
+}
+
+.form button:last-of-type:hover {
+  background: #475569;
+}
+
+/* =========================================
+   TASK SECTION
+========================================= */
+
+.tasks-section h2 {
+  font-size: 20px;
+  color: #202c40;
+  margin-bottom: 17px;
+  padding-bottom: 13px;
+  border-bottom: 1px solid #e9edf3;
+}
+
+/* =========================================
+   TASK LIST
+========================================= */
+
+.task-list {
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+}
+
+/* =========================================
+   TASK CARD
+========================================= */
+
+.task-card {
+  width: 100%;
+  min-height: 82px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  padding: 18px 20px;
+
+  background: #ffffff;
+  border: 1px solid #e5eaf1;
+  border-radius: 13px;
+
+  box-shadow: 0 4px 14px rgba(25, 39, 64, 0.05);
+
+  transition: all 0.25s ease;
+}
+
+.task-card:hover {
+  border-color: #d3deee;
+  box-shadow: 0 8px 22px rgba(25, 39, 64, 0.08);
+  transform: translateY(-2px);
+}
+
+/* =========================================
+   TASK CONTENT
+========================================= */
+
+.task-content {
+  flex: 1;
+  min-width: 0;
+  padding-right: 20px;
+}
+
+.task-content h3 {
+  font-size: 16px;
+  font-weight: 650;
+  color: #1d293d;
+  margin-bottom: 5px;
+
+  overflow-wrap: anywhere;
+}
+
+.task-content p {
+  font-size: 13px;
+  color: #7d8797;
+  line-height: 1.5;
+
+  overflow-wrap: anywhere;
+}
+
+/* =========================================
+   UPDATE + DELETE BUTTON CONTAINER
+========================================= */
+
+.task-buttons {
+  display: flex !important;
+  align-items: center;
+  justify-content: flex-end;
+
+  /* THIS IS THE GAP */
+  gap: 14px !important;
+
+  flex-shrink: 0;
+}
+
+/* =========================================
+   BOTH TASK BUTTONS
+========================================= */
+
+.task-buttons button {
+  border: none;
+  height: 36px;
+  min-width: 72px;
+
+  padding: 0 15px;
+
+  border-radius: 8px;
+
+  font-size: 12px;
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition: all 0.2s ease;
+}
+
+/* =========================================
+   UPDATE BUTTON
+========================================= */
+
+.task-buttons .update-btn {
+  background: #e8f1ff !important;
+  color: #2563eb !important;
+  border: 1px solid #d5e5ff !important;
+}
+
+.task-buttons .update-btn:hover {
+  background: #2563eb !important;
+  color: #ffffff !important;
+  border-color: #2563eb !important;
+  transform: translateY(-1px);
+}
+
+/* =========================================
+   DELETE BUTTON
+========================================= */
+
+.task-buttons .delete-btn {
+  background: #fff0f1 !important;
+  color: #dc3545 !important;
+  border: 1px solid #ffd8dc !important;
+}
+
+.task-buttons .delete-btn:hover {
+  background: #dc3545 !important;
+  color: #ffffff !important;
+  border-color: #dc3545 !important;
+  transform: translateY(-1px);
+}
+
+/* =========================================
+   NORMAL MESSAGES
+========================================= */
+
+.tasks-section > p {
+  color: #8993a3;
+  text-align: center;
+  padding: 25px;
+  font-size: 14px;
+}
+
+/* =========================================
+   POPUP OVERLAY
+========================================= */
+
+.popup-overlay {
+  position: fixed;
+  inset: 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: rgba(15, 23, 42, 0.45);
+
+  z-index: 999;
+}
+
+/* =========================================
+   POPUP BOX
+========================================= */
+
+.popup-box {
+  width: 340px;
+  max-width: 90%;
+
+  padding: 28px;
+
+  background: #ffffff;
+  border-radius: 15px;
+
+  text-align: center;
+
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.18);
+}
+
+.popup-box p {
+  color: #273449;
+  font-size: 15px;
+  margin-bottom: 22px;
+  line-height: 1.5;
+}
+
+.popup-box button {
+  min-width: 80px;
+  height: 38px;
+
+  border: none;
+  border-radius: 8px;
+
+  background: #2563eb;
+  color: white;
+
+  font-size: 13px;
+  font-weight: 600;
+
+  cursor: pointer;
+}
+
+.popup-box button:hover {
+  background: #1d4ed8;
+}
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media (max-width: 750px) {
+
+  .app {
+    padding: 25px 15px;
+  }
+
+  .container {
+    padding: 28px 20px;
+    border-radius: 18px;
+  }
+
+  .container h1 {
+    font-size: 28px;
+  }
+
+  .form {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .form input {
+    width: 100%;
+  }
+
+  .form button {
+    width: 100%;
+  }
+
+  .task-card {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .task-content {
+    
+    padding-right: 20;
+    flex: 1;
+    text-align: left;
+    min-width: 0;
+  }
+
+  .task-buttons {
+    width: 100%;
+    justify-content: flex-end;
+  }
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 450px) {
+
+  .container {
+    padding: 23px 15px;
+  }
+
+  .container h1 {
+    font-size: 25px;
+  }
+
+  .task-card {
+    padding: 16px;
+  }
+
+  .task-buttons {
+    width: 100%;
+    gap: 12px !important;
+  }
+
+  .task-buttons button {
+    flex: 1;
+  }
+}

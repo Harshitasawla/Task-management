@@ -1,0 +1,6 @@
+$kind: http-request
+name: home
+description: ""
+url: http://localhost:8000
+method: GET
+order: 3955667193318292
