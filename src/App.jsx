@@ -43,7 +43,9 @@ function App() {
 
       console.log("Tasks from backend:", data);
 
-      setTasks(data);
+      // Newest task sabse upar
+      setTasks([...data].reverse());
+
     } catch (error) {
       console.error(error);
       showMessage("Error loading tasks");

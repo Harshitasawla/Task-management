@@ -93,7 +93,7 @@ body {
 }
 
 /* =========================================
-   FORM BUTTONS
+   FORM BUTTON
 ========================================= */
 
 .form button {
@@ -101,7 +101,7 @@ body {
   padding: 0 20px;
   border: none;
   border-radius: 9px;
-  background: #2563eb;
+  background: #64748b;
   color: white;
   font-size: 13px;
   font-weight: 600;
@@ -111,28 +111,8 @@ body {
 }
 
 .form button:hover {
-  background: #1d4ed8;
-  transform: translateY(-1px);
-}
-
-/* Update Task button */
-
-.form button:first-of-type {
-  background: #2563eb;
-}
-
-.form button:first-of-type:hover {
-  background: #1d4ed8;
-}
-
-/* Cancel button */
-
-.form button:last-of-type {
-  background: #64748b;
-}
-
-.form button:last-of-type:hover {
   background: #475569;
+  transform: translateY(-1px);
 }
 
 /* =========================================
@@ -163,7 +143,7 @@ body {
 
 .task-card {
   width: 100%;
-  min-height: 82px;
+  min-height: 110px;
 
   display: flex;
   align-items: center;
@@ -172,8 +152,8 @@ body {
   padding: 18px 20px;
 
   background: #ffffff;
-  border: 1px solid #e5eaf1;
-  border-radius: 13px;
+  border: 1px solid #dfe6ef;
+  border-radius: 15px;
 
   box-shadow: 0 4px 14px rgba(25, 39, 64, 0.05);
 
@@ -187,13 +167,17 @@ body {
 }
 
 /* =========================================
-   TASK CONTENT
+   TASK CONTENT - LEFT SIDE
 ========================================= */
 
 .task-content {
   flex: 1;
   min-width: 0;
-  padding-right: 20px;
+
+  padding-right: 25px;
+
+  /* IMPORTANT */
+  text-align: left !important;
 }
 
 .task-content h3 {
@@ -201,6 +185,9 @@ body {
   font-weight: 650;
   color: #1d293d;
   margin-bottom: 5px;
+
+  /* IMPORTANT */
+  text-align: left !important;
 
   overflow-wrap: anywhere;
 }
@@ -210,22 +197,30 @@ body {
   color: #7d8797;
   line-height: 1.5;
 
+  /* IMPORTANT */
+  text-align: left !important;
+
   overflow-wrap: anywhere;
 }
 
 /* =========================================
    UPDATE + DELETE BUTTON CONTAINER
+   RIGHT SIDE
 ========================================= */
 
 .task-buttons {
   display: flex !important;
+
+  flex-direction: row;
   align-items: center;
   justify-content: flex-end;
 
-  /* THIS IS THE GAP */
   gap: 14px !important;
 
   flex-shrink: 0;
+
+  /* IMPORTANT */
+  margin-left: auto;
 }
 
 /* =========================================
@@ -234,12 +229,13 @@ body {
 
 .task-buttons button {
   border: none;
+
   height: 36px;
-  min-width: 72px;
+  min-width: 90px;
 
   padding: 0 15px;
 
-  border-radius: 8px;
+  border-radius: 9px;
 
   font-size: 12px;
   font-weight: 600;
@@ -263,6 +259,7 @@ body {
   background: #2563eb !important;
   color: #ffffff !important;
   border-color: #2563eb !important;
+
   transform: translateY(-1px);
 }
 
@@ -280,6 +277,7 @@ body {
   background: #dc3545 !important;
   color: #ffffff !important;
   border-color: #dc3545 !important;
+
   transform: translateY(-1px);
 }
 
@@ -388,6 +386,7 @@ body {
     width: 100%;
   }
 
+  /* Task card mobile */
   .task-card {
     align-items: flex-start;
     flex-direction: column;
@@ -395,16 +394,20 @@ body {
   }
 
   .task-content {
-    
-    padding-right: 20;
-    flex: 1;
-    text-align: left;
-    min-width: 0;
+    width: 100%;
+    padding-right: 0;
+    text-align: left !important;
+  }
+
+  .task-content h3,
+  .task-content p {
+    text-align: left !important;
   }
 
   .task-buttons {
     width: 100%;
     justify-content: flex-end;
+    margin-left: 0;
   }
 }
 
